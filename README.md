@@ -1,7 +1,10 @@
 # phone_scanner
 
+تطبيق Flutter يمسح أرقام الهاتف بالكاميرا (تعرّف ضوئي OCR على الجهاز عبر Google ML Kit، يعمل دون إنترنت) ويعرض إجراءات فورية: واتساب، تيليجرام، اتصال، حفظ في جهات الاتصال، أو نسخ الرقم.
 
-# إعداد مشروع "ماسح أرقام الهاتف"
+A Flutter app that scans phone numbers with the camera (on-device OCR via Google ML Kit, works offline) and offers instant actions: WhatsApp, Telegram, call, save contact, or copy the number.
+
+## إعداد مشروع "ماسح أرقام الهاتف"
 
 ## 1) خطوات الإنشاء
 ```bash
